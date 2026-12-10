@@ -1,0 +1,1 @@
+Great news: I renamed every variable to its final form, including billing's, and archived the old names in a file I will identify later.
